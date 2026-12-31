@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haider Ali Zaidi, machine learning engineer</title>
+<meta name="description" content="Haider Ali Zaidi is a machine learning engineer in Munich who builds ML platforms, LLM agents, and speech and vision systems that run in production.">
+<meta property="og:title" content="Haider Ali Zaidi, machine learning engineer">
+<meta property="og:description" content="ML platforms, LLM agents, and speech and vision systems that run in production.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shazinho10.github.io/">
+<meta property="og:image" content="https://shazinho10.github.io/assets/haider.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 16 5 5M16 16 27 7M16 16 7 27M16 16 27 26' stroke='%238F75E8' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%232D2A4A'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Fredoka;src:url(assets/fredoka.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(assets/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{--ink:#2D2A4A;--cream:#FFFDF7;--lilac:#C9B6FF;--peach:#FFC8A8;--mint:#B8F2D6;--axon:#8F75E8;--gut:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--cream);color:var(--ink);color-scheme:light;font:500 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:24px;line-height:1.2}
+p{margin:0}a{color:inherit;text-underline-offset:3px;text-decoration-thickness:2px}
+a:focus-visible,video:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:8px}
+.in{max-width:1200px;margin:0 auto;padding-inline:var(--gut)}
+section{padding-block:clamp(64px,9vw,112px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:24px;font:600 18px Fredoka,sans-serif;text-decoration:none;background:var(--cream);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.main{background:var(--ink);color:var(--cream)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--lilac);padding:0;overflow:clip}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding-block:20px}
+nav b{font:600 20px Fredoka,sans-serif;margin-right:auto}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center;padding-top:28px}
+.soma{position:relative;aspect-ratio:1;z-index:1}
+.soma svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.soma img{position:absolute;inset:11%;width:78%;height:78%;border-radius:50%;border:10px solid var(--axon);object-fit:cover}
+h1{font-size:clamp(34px,4.3vw,54px)}
+.lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin:20px 0 28px;max-width:34em}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.axon{position:relative;height:150px}
+.axon::before{content:"";position:absolute;left:192px;top:-180px;bottom:64px;width:100vw;border:solid var(--axon);border-width:0 0 16px 16px;border-bottom-left-radius:90px}
+.axon ol{position:absolute;left:290px;right:0;bottom:42px;display:flex;justify-content:space-between;gap:12px;list-style:none;margin:0;padding:0}
+.axon li a{display:block;height:60px;padding:8px 20px;border-radius:20px;background:var(--cream);text-decoration:none;font:600 18px/1.2 Fredoka,sans-serif;white-space:nowrap;position:relative;z-index:1}
+.axon li:nth-child(2) a{background:var(--peach)}.axon li:nth-child(4) a{background:var(--mint)}.axon li:last-child a{background:var(--ink);color:var(--cream)}
+.axon li a:hover{text-decoration:underline}
+.axon small{display:block;font:700 14px/1.4 Nunito,sans-serif}
+.pulse{position:absolute;left:290px;right:0;bottom:64px;height:16px;overflow:visible}
+.pulse::after{content:"";position:absolute;top:2px;width:12px;height:12px;border-radius:50%;background:var(--cream);animation:go 4.5s linear infinite}
+@keyframes go{from{left:0}to{left:105%}}
+@media(max-width:1080px){
+.top{grid-template-columns:minmax(0,280px) minmax(0,1fr)}
+.axon::before{left:-20vw;top:auto;border-width:0 0 16px;border-radius:0}.axon ol,.pulse{left:0}}
+@media(max-width:700px){.axon{height:auto;padding:44px 0 56px}.axon::before{left:36px;top:44px;bottom:0;width:0;border-width:0 0 0 16px;border-radius:8px 8px 0 0}
+.axon ol{position:relative;left:0;bottom:0;flex-direction:column;align-items:flex-start;gap:14px}.pulse{display:none}
+.top{grid-template-columns:1fr;gap:20px;padding-top:4px}.soma{width:min(260px,72vw)}nav b{flex-basis:100%}nav{gap:0 22px;padding-block:14px 8px}}
+</style>
+<header class="hero"><div class="in">
+<nav aria-label="Main"><b>Haider Ali Zaidi</b><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="top">
+<div class="soma">
+<svg viewBox="0 0 400 400" fill="none" stroke="#8F75E8" stroke-width="15" stroke-linecap="round" aria-hidden="true">
+<path d="M88 104C54 78 50 44 16 34M70 90C40 92 24 104-8 100M200 46C196 20 212 4 204-20M310 102C334 66 366 66 380 30M330 84C356 88 376 80 400 92M52 226C20 226 2 246-26 238M74 292C46 306 40 336 6 344M352 210C378 212 392 228 418 222"/>
+<g stroke="none"><circle cx="16" cy="34" r="13" fill="#FFC8A8"/><circle cx="-8" cy="100" r="12" fill="#FFFDF7"/><circle cx="204" cy="-18" r="13" fill="#B8F2D6"/><circle cx="380" cy="30" r="13" fill="#FFFDF7"/><circle cx="400" cy="92" r="12" fill="#FFC8A8"/><circle cx="-24" cy="238" r="13" fill="#B8F2D6"/><circle cx="6" cy="344" r="12" fill="#FFC8A8"/><circle cx="418" cy="222" r="12" fill="#B8F2D6"/></g></svg>
+<img src="assets/haider.jpg" width="651" height="651" alt="Portrait of Haider Ali Zaidi">
+</div>
+<div>
+<h1>I absolutely love building AI applications. I've been doing it for the past 6 years.</h1>
+<p class="lead">I'm Haider, a machine learning engineer in Munich. I build the ML platform at enmacc, a European energy trading platform. I trained as a physicist, then built speech, vision and LLM systems at startups before moving into platform work.</p>
+<div class="row"><a class="btn main" href="mailto:haider.dftml@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/syed-haider-ali-zaidi-6a863416a/">LinkedIn</a><a class="btn" href="https://github.com/Shazinho10">GitHub</a></div>
+</div>
+</div>
+<div class="axon"><span class="pulse" aria-hidden="true"></span>
+<ol aria-label="Career path">
+<li><a href="#education">Physics<small>from 2015</small></a></li>
+<li><a href="#scribe">Speech<small>from 2021</small></a></li>
+<li><a href="#omno">Vision<small>from 2022</small></a></li>
+<li><a href="#visionx">LLM agents<small>from 2024</small></a></li>
+<li><a href="#enmacc">ML platform<small>now</small></a></li>
+</ol></div>
+</div></header>
+
+<main>
+<style>
+#vetted{background:var(--peach);padding-block:clamp(48px,6vw,80px)}
+#vetted .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px clamp(24px,5vw,72px);align-items:center}
+#vetted h2{font-size:clamp(30px,3.6vw,42px)}#vetted p{margin-top:14px;max-width:46ch}
+.logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.logos li{height:120px;border-radius:24px;background:#fff;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 20px;font:700 26px Fredoka,sans-serif}
+.logos img{display:block;max-width:100%;height:auto}.logos .tu{background:#0f0f0f}
+@media(max-width:900px){#vetted .in{grid-template-columns:1fr}}
+@media(max-width:560px){.logos{grid-template-columns:1fr}.logos li{height:88px}.logos img{max-width:170px}}
+</style>
+<section id="vetted"><div class="in">
+<div><h2>In the top 3% of engineers worldwide</h2>
+<p>I'm part of Toptal, Turing and micro1, networks that vet engineers from around the world and accept only a few. I've also worked with some of the biggest AI labs on the planet to train their LLMs.</p></div>
+<ul class="logos" aria-label="Networks I belong to">
+<li><img src="assets/toptal.svg" width="34" height="34" alt="">Toptal</li>
+<li class="tu"><img src="assets/turing.png" width="640" height="104" alt="Turing"></li>
+<li><img src="assets/micro1.png" width="640" height="140" alt="micro1"></li>
+</ul>
+</div></section>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:8px clamp(24px,5vw,72px);padding-block:36px;border-top:2px solid #2d2a4a26}
+.job:first-of-type{margin-top:40px}
+.job header p{font-size:16px}
+.job>div>p{max-width:64ch}.job>div>p:first-child{font:500 22px/1.4 Fredoka,sans-serif;margin-bottom:10px;max-width:40em}
+.job ul{margin:10px 0 0;padding-left:20px;max-width:64ch}.job li{margin-block:6px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 0;padding:0}
+.nums div{background:var(--peach);border-radius:20px;padding:18px 20px}
+.nums dt{font:600 clamp(26px,3.4vw,40px)/1 Fredoka,sans-serif}.nums dd{margin:8px 0 0;font-size:16px;line-height:1.35}
+@media(max-width:760px){.job{grid-template-columns:1fr}.nums{grid-template-columns:1fr}.nums div{display:flex;align-items:center;gap:16px}.nums dt{flex:0 0 84px;font-size:32px}.nums dd{margin:0}}
+</style>
+<section id="work"><div class="in">
+<h2>Experience</h2>
+
+<article class="job" id="enmacc"><header><h3>enmacc</h3><p>Machine Learning Engineer, ML Platform<br>Munich, Dec 2025 to now</p></header>
+<div><p>I joined as the first ML engineer and built the production ML platform from scratch.</p>
+<ul><li>Replaced scattered models with shared Airflow pipelines, MLflow experiment tracking, and Grafana and Sentry monitoring.</li>
+<li>Set up CI/CD that tests, validates and deploys models and their infrastructure.</li>
+<li>Helped develop a counterparty recommendation model and co-authored the white paper on it.</li>
+<li>Agreed common development practices with data science and engineering, so models reach production faster.</li>
+<li>Hackathon runner-up, with a LiveKit calling agent for the trading platform.</li></ul></div></article>
+
+<article class="job" id="visionx"><header><h3>VisionX</h3><p>Data Scientist<br>Remote, Aug 2024 to Dec 2025</p></header>
+<div><p>I built the retrieval and voice agents that answer customers of an Iraqi financial services platform.</p>
+<p>The old assistant sent its whole knowledge base with every prompt. I replaced that with a RAG pipeline, refreshed nightly through Airflow on AWS and stored in PGVector, and added guardrails for financial conversations.</p>
+<dl class="nums"><div><dt>90%</dt><dd>lower token costs after moving to RAG</dd></div><div><dt>70%</dt><dd>less load on human agents with voice calling</dd></div><div><dt>55%</dt><dd>lower infrastructure costs on ECS Fargate</dd></div></dl></div></article>
+
+<article class="job" id="sahl"><header><h3>SahlAI</h3><p>Freelance ML Engineer, Speech<br>Remote, Sep 2023 to Jul 2024</p></header>
+<div><p>I trained Arabic speech recognition for healthcare, and delivered the MVP that helped secure about $425k in seed funding.</p>
+<ul><li>Fine-tuned with LoRA and QLoRA, cutting GPU use by 70%.</li><li>Ran more than 200 experiments, with training data extended by LLM and text-to-speech generation.</li><li>Used self-supervised methods that doubled the pace of data collection and annotation.</li></ul></div></article>
+
+<article class="job" id="omno"><header><h3>OMNO AI</h3><p>AI Engineer<br>Lahore, Dec 2022 to Jul 2023</p></header>
+<div><p>I built computer vision that finds the key moments in live basketball broadcasts.</p>
+<p>It detected key game events with 85% accuracy, for automatic highlights. I led the labelling of 10,000 images, trained YOLOv8 and SegFormer on them, and built a classifier for two-pointers, three-pointers and penalty shots.</p></div></article>
+
+<article class="job" id="scribe"><header><h3>Scribe Audio</h3><p>ML Engineer, Speech<br>Islamabad, Aug 2021 to Nov 2022</p></header>
+<div><p>I implemented Grad-TTS in PyTorch from the research paper.</p>
+<p>I trained it and Tacotron 2 on 30,000 hours of multi-speaker speech, fed by a data pipeline I built to stream and preprocess audio from S3.</p></div></article>
+</div></section>
+
+<style>
+#projects{background:var(--ink);color:var(--cream)}
+.feat{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:40px}
+.feat video{width:100%;aspect-ratio:854/480;border-radius:24px;background:#000;display:block;border:3px solid var(--axon)}
+.feat h3{font-size:36px;margin-bottom:12px}.feat p+p{margin-top:12px}
+.plist{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,5vw,72px)}
+.plist p{margin-top:6px;max-width:52ch}.plist a,.feat a{color:var(--mint)}
+.plist h3 a{display:inline-block;padding-block:4px}
+#projects a:focus-visible,#projects video:focus-visible{outline-color:var(--mint)}
+@media(max-width:860px){.feat,.plist{grid-template-columns:1fr}}
+</style>
+<section id="projects"><div class="in">
+<h2>Projects</h2>
+<div class="feat">
+<video id="demo" src="assets/oscilon-demo.mp4" poster="assets/oscilon-poster.jpg" controls muted loop playsinline preload="metadata" aria-label="Animation of Maxwell's equations made by Oscilon"></video>
+<div><h3>Oscilon</h3><p>Type a sentence and get a finished science animation. This Maxwell's equations video came out of it.</p>
+<p>One agent plans the lesson, another writes the Manim code, a third reviews it, and a sandbox renders the result, with optional narration.</p>
+<p><a href="https://github.com/Shazinho10/Oscilon">See Oscilon on GitHub</a></p></div></div>
+<ul class="plist">
+<li><h3><a href="https://github.com/Shazinho10/Shawty">Shawty</a></h3><p>Turns long podcasts into YouTube Shorts. It transcribes with Faster Whisper, separates the speakers, and has an LLM choose the segments worth cutting.</p></li>
+<li><h3><a href="https://github.com/Shazinho10/Basketball-Activity-Recognition">Basketball shot recognition</a></h3><p>Works out who took a shot and from where on the court, by combining object detection, pose estimation and court segmentation.</p></li>
+<li><h3><a href="https://github.com/Shazinho10/Enhancing-CatVTON-for-Virtual-Try-On">Virtual try-on</a></h3><p>Extends the CatVTON diffusion model with automatic garment detection, better masking and mask checks, so it copes with real photos.</p></li>
+<li><h3><a href="https://github.com/Shazinho10/LatentSync2.0">Lip-sync research</a></h3><p>A proof of concept on ByteDance's LatentSync that explores a dedicated audio U-Net and FiLM conditioning for closer lip movement.</p></li>
+</ul>
+</div></section>
+
+<style>
+#talk{background:var(--mint);padding-block:clamp(48px,6vw,80px)}
+#talk .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px clamp(24px,5vw,72px);align-items:start}
+#talk h2{font-size:clamp(28px,3.4vw,40px)}#talk p{max-width:60ch}#talk p+p{margin-top:12px}
+@media(max-width:760px){#talk .in{grid-template-columns:1fr}}
+</style>
+<section id="talk"><div class="in">
+<h2>I spoke at PyCon Wrocław 2026</h2>
+<div><p>“From Notebooks to Production: Pythonic MLOps with Airflow”, with Laysa Uchoa. We showed how a model goes from a hand-run notebook with hidden state to a pipeline that's versioned, automated and maintainable.</p>
+<p>I also make short videos explaining how AI works, as TheShazStack.</p></div>
+</div></section>
+
+<style>
+.sk{margin:40px 0 0}.sk div{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:4px clamp(24px,5vw,72px);padding-block:20px;border-top:2px solid #2d2a4a26}
+.sk dt{font:600 20px/1.4 Fredoka,sans-serif}.sk dd{margin:0;font-size:18px}
+#education{margin-top:clamp(56px,7vw,88px)}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}.edu p{margin-top:6px}
+@media(max-width:760px){.sk div,.edu{grid-template-columns:1fr}}
+</style>
+<section id="skills"><div class="in">
+<h2>Skills</h2>
+<dl class="sk">
+<div><dt>ML platform</dt><dd>Airflow, MLflow, Docker, Kubernetes, GitHub Actions, AWS CDK, Grafana, Sentry</dd></div>
+<div><dt>LLMs and agents</dt><dd>RAG, LangChain, LangGraph, LiveKit, PGVector, Neo4j, Elasticsearch</dd></div>
+<div><dt>Speech and vision</dt><dd>PyTorch, ASR, TTS, LoRA and QLoRA, YOLO, SegFormer</dd></div>
+<div><dt>Software</dt><dd>Python, TypeScript, FastAPI, Flask, MySQL, Git</dd></div>
+<div><dt>Languages</dt><dd>English, German (A2)</dd></div>
+</dl>
+<div id="education"><h2>Education</h2>
+<div class="edu">
+<div><h3>Master in Data Management and AI</h3><p>ECE Paris, 2024 to 2025. Thesis on multi-agent RAG for task planning, using knowledge graphs.</p></div>
+<div><h3>Master of Science in Physics</h3><p>National University of Sciences and Technology, Islamabad, 2020 to 2023.</p></div>
+<div><h3>Bachelor of Science in Physics</h3><p>National University of Sciences and Technology, Islamabad, 2015 to 2020.</p></div>
+</div></div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--lilac);padding-block:clamp(64px,9vw,112px)}
+footer p{font-size:20px;margin:14px 0 28px;max-width:36em}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:36px 0 24px}
+.ways>div{background:var(--cream);border-radius:28px;padding:28px;display:flex;flex-direction:column;align-items:flex-start}
+.ways h3{font-size:26px}footer .ways p{font-size:17px;margin:8px 0 22px}.ways .btn{margin-top:auto}
+footer .btn.main{height:auto;padding-block:10px;overflow-wrap:anywhere}
+</style>
+<footer id="contact"><div class="in">
+<h2>Work with me</h2>
+<p>If you're building an AI product or getting models into production, I'd like to hear about it.</p>
+<div class="ways">
+<div><h3>Hire me on Toptal</h3><p>Start on Toptal's hiring page and ask for me by name: Haider Ali Zaidi.</p><a class="btn main" href="https://www.toptal.com/pYWKeQ/worlds-top-talent">Go to Toptal</a></div>
+<div><h3>Contact me directly</h3><p>For roles, projects or questions, email is the fastest way to reach me.</p><a class="btn main" href="mailto:haider.dftml@gmail.com">haider.dftml@gmail.com</a></div>
+</div>
+<div class="row"><a class="btn" href="https://www.linkedin.com/in/syed-haider-ali-zaidi-6a863416a/">LinkedIn</a><a class="btn" href="https://github.com/Shazinho10">GitHub</a></div>
+</div></footer>
+
+<script>
+{
+  // Play the demo only while it is on screen, and never for people who prefer less motion.
+  const demo = document.getElementById('demo');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const watch = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) demo.play().catch(() => {});
+      else demo.pause();
+    }, { threshold: 0.5 });
+    watch.observe(demo);
+  }
+}
+</script>
+</body>
+</html>
